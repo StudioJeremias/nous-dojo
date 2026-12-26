@@ -17,6 +17,9 @@
 <script>document.documentElement.className="js"+(matchMedia("(prefers-reduced-motion:reduce)").matches?"":" intro")</script>
 </head>
 <body>
+<header class="bx"><div class="bx__in"><a class="bx__l" href="#" aria-label="Nous Dojo, voltar ao topo"><svg fill="currentColor" viewBox="-258 -224 516 448"><path fill="#fff" d="M-65.69 218.43L-235.33 48.79A69 69 0 0 1 -235.33 -48.79L-107.83 -176.28A69 69 0 0 1 -10.25 -176.28L139.03 -27.00L67.75 -27.00L-41.37 -136.12A25 25 0 0 0 -76.72 -136.12L-195.16 -17.68A25 25 0 0 0 -195.16 17.68L-30.05 182.79A9 9 0 0 1 -30.05 195.52L-52.96 218.43A9 9 0 0 1 -65.69 218.43z"/><path fill="#fff" transform="rotate(180)" d="M-65.69 218.43L-235.33 48.79A69 69 0 0 1 -235.33 -48.79L-107.83 -176.28A69 69 0 0 1 -10.25 -176.28L139.03 -27.00L67.75 -27.00L-41.37 -136.12A25 25 0 0 0 -76.72 -136.12L-195.16 -17.68A25 25 0 0 0 -195.16 17.68L-30.05 182.79A9 9 0 0 1 -30.05 195.52L-52.96 218.43A9 9 0 0 1 -65.69 218.43z"/><path fill="#ef8e25" d="M-138.5-27H138.5L159.6-5.9A8.4 8.4 0 0 1 159.6 5.9L138.5 27H-138.5L-159.6 5.9A8.4 8.4 0 0 1-159.6-5.9z"/></svg></a><nav aria-label="Principal"><a href="#aulas">As aulas</a><a href="#dojo">O dojo</a><a href="#local">Endereço</a></nav><a class="bx__b" data-zap="Olá! Vi o site do Nous Dojo e quero treinar jiu-jitsu."  href="#">Quero treinar</a><button class="bx__h" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="bx-menu"><i></i><i></i></button></div></header>
+<div class="bx__m" id="bx-menu" hidden><nav aria-label="Menu"><a href="#aulas">As aulas</a><a href="#dojo">O dojo</a><a href="#local">Endereço</a></nav><a class="bx__b" data-zap="Olá! Vi o site do Nous Dojo e quero treinar jiu-jitsu."  href="#">Quero treinar</a></div>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
   <path id="g" d="M-65.69 218.43L-235.33 48.79A69 69 0 0 1 -235.33 -48.79L-107.83 -176.28A69 69 0 0 1 -10.25 -176.28L139.03 -27.00L67.75 -27.00L-41.37 -136.12A25 25 0 0 0 -76.72 -136.12L-195.16 -17.68A25 25 0 0 0 -195.16 17.68L-30.05 182.79A9 9 0 0 1 -30.05 195.52L-52.96 218.43A9 9 0 0 1 -65.69 218.43z"/><path id="b" d="M-138.5-27H138.5L159.6-5.9A8.4 8.4 0 0 1 159.6 5.9L138.5 27H-138.5L-159.6 5.9A8.4 8.4 0 0 1-159.6-5.9z"/>
   <mask id="m" maskUnits="userSpaceOnUse" x="-270" y="-240" width="540" height="480"><path class="fio-m" pathLength="1" d="M-33.02 215.46L-215.95 32.53A46 46 0 0 1 -215.95 -32.53L-91.57 -156.91A46 46 0 0 1 -26.52 -156.91L86.41 -43.98"/></mask>
@@ -24,7 +27,7 @@
 
 <nav class="barra" aria-label="Menu" inert>
   <a class="marca" href="#topo" aria-label="Voltar ao topo"><svg viewBox="-258 -224 516 448"><path fill="#141615" d="M-65.69 218.43L-235.33 48.79A69 69 0 0 1 -235.33 -48.79L-107.83 -176.28A69 69 0 0 1 -10.25 -176.28L139.03 -27.00L67.75 -27.00L-41.37 -136.12A25 25 0 0 0 -76.72 -136.12L-195.16 -17.68A25 25 0 0 0 -195.16 17.68L-30.05 182.79A9 9 0 0 1 -30.05 195.52L-52.96 218.43A9 9 0 0 1 -65.69 218.43z"/><path fill="#141615" transform="rotate(180)" d="M-65.69 218.43L-235.33 48.79A69 69 0 0 1 -235.33 -48.79L-107.83 -176.28A69 69 0 0 1 -10.25 -176.28L139.03 -27.00L67.75 -27.00L-41.37 -136.12A25 25 0 0 0 -76.72 -136.12L-195.16 -17.68A25 25 0 0 0 -195.16 17.68L-30.05 182.79A9 9 0 0 1 -30.05 195.52L-52.96 218.43A9 9 0 0 1 -65.69 218.43z"/><path fill="#ef8e25" d="M-138.5-27H138.5L159.6-5.9A8.4 8.4 0 0 1 159.6 5.9L138.5 27H-138.5L-159.6 5.9A8.4 8.4 0 0 1-159.6-5.9z"/></svg></a>
-  <div class="elos"><a href="#turno">Turnos</a><a href="#dojo">O dojo</a><a href="#local">Endereço</a></div>
+  <div class="elos"><a href="#dojo">O dojo</a><a href="#local">Endereço</a></div>
   <a class="bt" data-zap="Olá! Vi o site do Nous Dojo e quero treinar jiu-jitsu." href="#">Quero treinar</a>
 </nav>
 
@@ -46,25 +49,9 @@
   <p><b>R. Leda Maria Toledo A. Menabó</b><span>Itu/SP, 13303-521</span></p>
 </section>
 
-<section class="vire" id="turno" data-v>
-  <div class="cab">
-    <h2 class="t"><i>Vire</i> <i>o</i> <i>jogo.</i></h2>
-    <p>No jiu-jitsu, quem está por baixo pode terminar por cima. O nome disso é raspagem. Puxe o símbolo, passe da metade e deixe o seu turno por cima.</p>
-  </div>
-  <div class="cena" id="cena">
-    <div class="cam alto"><svg viewBox="-258 -224 516 448" aria-hidden="true"><use href="#g"/><use href="#g" transform="rotate(180)"/></svg><p class="pal pm">manhã<small>a partir das 9h</small></p><p class="pal pn">noite<small>a partir das 17h</small></p></div>
-    <div class="cam baixo" aria-hidden="true"><svg viewBox="-258 -224 516 448" aria-hidden="true"><use href="#g"/><use href="#g" transform="rotate(180)"/></svg><p class="pal pm">manhã<small>a partir das 9h</small></p><p class="pal pn">noite<small>a partir das 17h</small></p></div>
-    <div class="cam" aria-hidden="true"><svg viewBox="-258 -224 516 448"><use class="br" href="#b"/></svg></div>
-    <button type="button" class="pega" id="pega" aria-label="Virar: trocar o turno que está por cima"></button>
-  </div>
-  <div class="pe">
-    <p class="dica" id="dica">Puxe o símbolo para o lado.</p>
-    <p class="turno" id="info" aria-live="polite"></p>
-    <div class="quem" role="group" aria-label="Para quem é a aula"><button type="button" data-q="É para mim." aria-pressed="true">Para mim</button><button type="button" data-q="É para uma criança." aria-pressed="false">Para uma criança</button></div>
-    <a class="bt" id="pedido" href="#">Marcar uma aula</a>
-  </div>
-</section>
-
+<section class="oq" id="aulas"><div class="oq__w"><div class="oq__h"><h2>Jiu-jitsu de manhã e à noite.</h2><p>No dojo de Stefano Correa, em Itu, todos os dias da semana.</p></div>
+<ul class="oq__g"><li><span class="oq__n" aria-hidden="true">01</span><div><h3>Adultos</h3><p>Para quem pisa no tatame pela primeira vez e para quem já treina.</p></div></li><li><span class="oq__n" aria-hidden="true">02</span><div><h3>Crianças</h3><p>No Nous Kids, elas têm nome na parede e lugar no tatame.</p></div></li><li><span class="oq__n" aria-hidden="true">03</span><div><h3>De manhã</h3><p>Segunda a sábado, das 9h às 13h. Domingo, das 10h às 11h.</p></div></li><li><span class="oq__n" aria-hidden="true">04</span><div><h3>À noite</h3><p>Segunda a quinta, das 17h às 21h. Sexta, até as 20h.</p></div></li></ul>
+<a class="bt preto" data-zap="Olá! Vi o site do Nous Dojo e quero treinar jiu-jitsu.">Quero treinar</a></div></section>
 <section class="dojo" id="dojo">
   <figure class="f1" data-v><img src="img/faixas.webp" srcset="img/faixas-900.webp 900w,img/faixas.webp 2000w" sizes="100vw" width="2000" height="1125" loading="lazy" alt="Faixas azul e preta em primeiro plano; ao fundo, treino no tatame branco com a marca do Nous Dojo na parede"></figure>
   <div class="frase" data-v>
